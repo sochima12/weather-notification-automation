@@ -19,7 +19,7 @@ A weather automation built using Zapier, designed to retrieve weather data every
 5. Otherwise, a warm-weather email is sent.
 
 ## Workflow Screenshot
-![Weather Automation Workflow](workflow.png)
+![Weather Automation Workflow](Weather%20automation%20screenshot.jpg)
 
 ## Concepts Practiced
 - Triggers and actions
